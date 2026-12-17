@@ -1,0 +1,12 @@
+m32/build/
+build/
+game/
+assets/
+*.o
+*.a
+*.d
+*.exe
+*.EXE
+core.*
+__pycache__/
+*.pyc
